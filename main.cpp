@@ -1,4 +1,5 @@
 #include <iostream>
+#include <algorithm>
 using namespace std;
 
 // TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
